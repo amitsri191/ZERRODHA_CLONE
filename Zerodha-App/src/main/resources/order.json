@@ -1,0 +1,14 @@
+[
+    {
+         "name": "amit",
+         "qty": "2",
+         "price": "1200",
+         "mode": "sleep"
+    },
+    {
+             "name": "hemant",
+             "qty": "2",
+             "price": "1500",
+             "mode": "sleep"
+        }
+]
